@@ -1,0 +1,31 @@
+# Dunning Premier Landscape
+
+> Owner-operated lawn care and landscaping company serving Sarasota and Charlotte Counties, Florida. Owner: Tyler Dunning. Free estimates for new clients. Call or text (941) 408-4609.
+
+Tagline: Professional • Affordable • Quality You Can See. Beautiful landscapes begin here.
+
+## Contact
+- Phone / text: (941) 408-4609
+- Facebook: https://www.facebook.com/p/Dunning-Premier-Landscape-61594920150598/
+- Service area: Sarasota and Charlotte Counties, FL, including North Port, Port Charlotte, Englewood, Punta Gorda, Deep Creek.
+- No street address or office hours are published; call or text.
+
+## Services
+- [Lawn Care](https://rgwebd.github.io/dunningpremierlandscape/services/lawn-care.html): Mow • Blow • Edge • Weed Eat. Dependable lawn care that keeps your yard sharp, week after week.
+- [Tree & Palm Trimming & Removal](https://rgwebd.github.io/dunningpremierlandscape/services/tree-palm-trimming.html): Clean palm trims, tree trimming and removal for safer, better-looking properties.
+- [Stump Grinding](https://rgwebd.github.io/dunningpremierlandscape/services/stump-grinding.html): Get rid of ugly stumps and trip hazards and reclaim your yard space.
+- [Yard Cleanups & Junk Removal](https://rgwebd.github.io/dunningpremierlandscape/services/yard-cleanups-junk-removal.html): Overgrown yard? Let's clean it up! Refresh your property with a yard cleanup and junk removal.
+- [Landscape Design & Installation](https://rgwebd.github.io/dunningpremierlandscape/services/landscape-design-installation.html): Landscaping that boosts curb appeal. Fresh beds, plants and layouts that fit the Florida sun.
+- [Mulch, Plants, Sod & Rock](https://rgwebd.github.io/dunningpremierlandscape/services/mulch-plants-sod-rock.html): New sod, fresh mulch, decorative rock and plant installs that look finished.
+- Residential & Commercial Property Enhancements: complete property care for homes and businesses (https://rgwebd.github.io/dunningpremierlandscape/services.html#residential-commercial)
+
+## Pages
+- [Home](https://rgwebd.github.io/dunningpremierlandscape/)
+- [Services](https://rgwebd.github.io/dunningpremierlandscape/services.html)
+- [Our work](https://rgwebd.github.io/dunningpremierlandscape/gallery.html)
+- [About Tyler](https://rgwebd.github.io/dunningpremierlandscape/about.html)
+- [Areas served](https://rgwebd.github.io/dunningpremierlandscape/areas.html)
+- [FAQ](https://rgwebd.github.io/dunningpremierlandscape/faq.html)
+- [Free estimate](https://rgwebd.github.io/dunningpremierlandscape/contact.html)
+
+This website is a design preview by RGWebD.
